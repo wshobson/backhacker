@@ -1,4 +1,4 @@
-aiohttp==3.7.4.post0
+aiohttp==3.13.3
 alpaca-backtrader-api==0.13.1
 alpaca-trade-api==0.52.0
 alpha-vantage==2.3.1
