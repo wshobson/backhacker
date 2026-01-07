@@ -36,7 +36,7 @@ six==1.16.0
 soupsieve==2.2.1
 tabulate==0.8.9
 termcolor==1.1.0
-urllib3==1.26.4
+urllib3==2.6.3
 websocket-client==0.59.0
 websockets<9
 wrapt==1.12.1
